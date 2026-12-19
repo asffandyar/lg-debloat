@@ -13,7 +13,7 @@ You need a rooted LG TV with [Homebrew Channel](https://github.com/webosbrew/web
 Clone or download this repository, then run the setup script from its folder (replace `tv` with your TV's IP or SSH alias):
 
 ```sh
-git clone https://github.com/ChrisTitusTech/lg-debloat.git
+git clone https://github.com/asffandyar/lg-debloat.git
 cd lg-debloat
 ```
 
